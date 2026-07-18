@@ -1,0 +1,78 @@
+/* display => none block inline block-inline flex grid */
+
+/* justify-content => start center end space-between space-around space-evenly */
+/* align-items => start center end */
+/* flex-wrap => wrap wrap-reverce nowrap */
+/* flex-direction => column column-reverse row row-reverse */
+/* gap =>   flex bn ishlaydi */
+/* order => elements joylarini o'zgartirish uchun */
+
+/* grid =>  */
+/* prsevdo-class   psevdo elements */
+
+
+/* flex vs grid  */
+/* flex 1 fazali => flex justify-contend  */
+/* grid 2 fazali  => screenni bo'lish orqali amalga oshiriladi*/
+
+/* nerda flex neda grid */
+/* 10 yil =>  */
+
+
+.wrap {
+    width: 900px;
+    height: 600px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.one {
+    grid-column: 1/2;
+    grid-row: 1/4;
+    background-color: green;
+}
+
+.two {
+    grid-column: 2/4;
+    grid-row: 1/2;
+    background-color: green;
+}
+
+.three {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    background-color: orange;
+}
+
+.four {
+    grid-column: 3/4;
+    grid-row: 2/3;
+    background-color: red;
+}
+
+.five {
+    grid-column: 2/3;
+    grid-row: 3/4;
+    background-color: red;
+}
+
+.six {
+    grid-column: 3/4;
+    grid-row: 3/4;
+    background-color: orange;
+}
+
+.seven {
+    grid-column: 4/5;
+    grid-row: 1/2;
+    background-color: red;
+}
+
+.eight {
+    grid-column: 4/5;
+    grid-row: 2/4;
+    background-color: green;
+}

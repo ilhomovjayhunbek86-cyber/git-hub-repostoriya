@@ -1,0 +1,47 @@
+.wrap {
+    width: 700px;
+    height: 600px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.a {
+    grid: column 1/2;
+    grid-row: 1/2;
+    background-color: green;
+}
+
+.b {
+    grid-column: 2/3;
+    grid-row: 1/2;
+    background-color: orange;
+}
+
+.c {
+    grid-column: 3/4;
+    grid-row: 1/2;
+    background-color: blueviolet;
+}
+
+.d {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: palevioletred;
+}
+
+.i {
+    grid-column: 2/4;
+    grid-row: 2/4;
+    background-color: green;
+}
+
+.f {
+    grid-row :3/4;
+    background-color: blue;
+}
+
+
+
+

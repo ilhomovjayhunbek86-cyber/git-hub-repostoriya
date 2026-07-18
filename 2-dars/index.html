@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,
+        th,
+        tr,
+        td {
+            border: 2px solid black;
+            border-collapse: collapse;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th> NO.</th>
+            <th>Full Name</th>
+            <th>Position</th>
+            <th>Saler</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Bill Gates</td>
+            <td>Founder Microsoft</td>
+            <td>$1000</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Steve Jobs</td>
+            <td>Founder Apple</td>
+            <td>$1200</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Larry Page</td>
+            <td>Founder Google</td>
+            <td>$1100</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Mark Zuckeberg</td>
+            <td>Founder Facebook</td>
+            <td>$1300</td>
+        </tr>
+    </table>
+    <br><br>
+    <table>
+        <caption>A test table withmerged cells</caption>
+        <tr>
+            <td rowspan="2"></td>
+            <th colspan="2">Average</th>
+            <th rowspan="2">Red
+                eyes</th>
+
+        </tr>
+        <tr>
+
+            <th>height</th>
+            <th>weight</th>
+        </tr>
+        <tr>
+            <th>Males</th>
+            <td>1.9</td>
+            <td>0.003</td>
+            <td>40%</td>
+        </tr>
+        <tr>
+            <th>Females</th>
+            <td>1.7</td>
+            <td>0.002</td>
+            <td>43%</td>
+        </tr>
+    </table>
+    <br><br>
+    <table>
+        <tr>
+            <td>Columu 1</td>
+            <td>Columu 2</td>
+            <td>Columu 3</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Row 1 Cell 1</td>
+            <td>Row 1 Cell 2</td>
+            <td>Row 1 Cell 3</td>
+        </tr>
+
+        <tr>
+            <td>Row 2 Cell 2</td>
+            <td>Row 2 Cell 3</td>
+        </tr>
+        <tr>
+            <td colspan="3">Row 3 Cell 1</td>
+        </tr>
+
+    </table>
+    <br><br>        
+
+<h1>My feedback form</h1>
+
+    <form>
+
+        <ul>
+            <li>
+                Name:
+                <input type="text">
+            </li>
+
+            <li>
+                Email:
+                <input type="email">
+            </li>
+
+            <li>
+                Password:
+                <input type="password">
+            </li>
+
+            <br>
+
+            <li>
+                Please check all the emotions that apply to you:
+                <ul>
+                    <li>
+                        Angry
+                        <input type="checkbox" checked>
+                    </li>
+                    <li>
+                        Sad
+                        <input type="checkbox">
+                    </li>
+                    <li>
+                        Happy
+                        <input type="checkbox">
+                    </li>
+                    <li>
+                        Ambivalent
+                        <input type="checkbox">
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                How satisfied were you with our service?
+                <ul>
+                    <li>
+                        Very satisfied
+                        <input type="radio" name="service" checked>
+                    </li>
+                    <li>
+                        Satisfied
+                        <input type="radio" name="service">
+                    </li>
+                    <li>
+                        Didn't care
+                        <input type="radio" name="service">
+                    </li>
+                    <li>
+                        Dissatisfied
+                        <input type="radio" name="service">
+                    </li>
+                    <li>
+                        Very dissatisfied
+                        <input type="radio" name="service">
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                Further comments:
+                <textarea rows="4" cols="30"></textarea>
+            </li>
+
+            <br>
+
+            <li>
+                Bio photo:
+                <input type="file">
+            </li>
+
+            <li>
+                Location visited:
+                <select>
+                    <option>Select location</option>
+                    <option>Tashkent</option>
+                    <option>Samarqand</option>
+                    <option>Buxoro</option>
+                    <option>Xorazm</option>
+                </select>
+            </li>
+        </ul>
+
+        <input type="submit" value="submit">
+
+    </form>
+    <br><br>
+    <h2>Registration Form</h2>
+
+    <form>
+
+        First Name :
+        <input type="text" placeholder="Enter First Name">
+        <br><br>
+
+        Last Name :
+        <input type="text" placeholder="Enter Last Name">
+        <br><br>
+
+        Email :
+        <input type="email" placeholder="Enter Email Address">
+        <br><br>
+
+        Password :
+        <input type="password">
+        <br><br>
+
+        Gender:
+        <br>
+
+        Male
+        <input type="radio" name="gender">
+        <br>
+
+        Female
+        <input type="radio" name="gender">
+        <br>
+
+        Other
+        <input type="radio" name="gender">
+        <br><br>
+
+        Age :
+        <input type="number">
+        <br><br>
+
+        Preferences :
+        <br>
+
+        Acrylic Painting
+        <input type="checkbox">
+        <br>
+
+        Oil Painting
+        <input type="checkbox">
+        <br>
+
+        Water Color Painting
+        <input type="checkbox">
+        <br><br>
+
+        Select Occupation
+        <select>
+            <option>Student</option>
+            <option>Teacher</option>
+            <option>Developer</option>
+            <option>Designer</option>
+        </select>
+
+        <br><br>
+
+        Bio
+        <br>
+
+        <textarea rows="8" cols="40" placeholder="Share few lines about yourself..."></textarea>
+
+        <br><br>
+
+        <input type="reset" value="RESET">
+        <input type="submit" value="SUBMIT">
+
+    </form>
+   
+
+</body>
+
+</html>
